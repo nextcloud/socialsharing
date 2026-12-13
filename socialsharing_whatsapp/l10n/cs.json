@@ -1,7 +1,6 @@
 { "translations": {
     "Social sharing via WhatsApp" : "Sociální sdílení prostřednictvím WhatsApp",
     "Enable direct sharing of files via WhatsApp, using shared links." : "Zapnout přímé sdílení souborů prostřednictvím WhatsApp, využívající odkazy na sdílení.",
-    "I shared a file with you" : "Sdílím vám/Ti soubor",
-    "Share to Whatsapp" : "Sdílet na Whatsapp"
+    "I shared a file with you" : "Sdílím vám/Ti soubor"
 },"pluralForm" :"nplurals=4; plural=(n == 1 && n % 1 == 0) ? 0 : (n >= 2 && n <= 4 && n % 1 == 0) ? 1: (n % 1 != 0 ) ? 2 : 3;"
 }
