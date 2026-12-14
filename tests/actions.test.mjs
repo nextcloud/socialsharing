@@ -40,7 +40,7 @@ const expected = {
 		url: () => `https://twitter.com/intent/tweet?url=${link}`,
 	},
 	socialsharing_whatsapp: {
-		label: 'Share to Whatsapp',
+		label: 'Share to WhatsApp',
 		url: (text) => `whatsapp://send?text=${text}:%0A%0A${link}`,
 	},
 }
