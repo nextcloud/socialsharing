@@ -31,6 +31,8 @@ appstore:
 	--exclude=phpunit*xml \
 	--exclude=tests \
 	--exclude=vendor/bin \
+	--exclude=vendor/bamarni \
+	--exclude=vendor-bin \
 	--exclude=node_modules \
 	$(project_dir) $(sign_dir)
 	@echo "Signing…"

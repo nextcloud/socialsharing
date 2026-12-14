@@ -4,8 +4,9 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a593509de1d62c8956b4e3cc4421abf3",
-    "packages": [
+    "content-hash": "5983b90c084824701511a545339ee9ab",
+    "packages": [],
+    "packages-dev": [
         {
             "name": "bamarni/composer-bin-plugin",
             "version": "1.9.1",
@@ -62,9 +63,7 @@
                 "source": "https://github.com/bamarni/composer-bin-plugin/tree/1.9.1"
             },
             "time": "2026-02-04T10:18:12+00:00"
-        }
-    ],
-    "packages-dev": [
+        },
         {
             "name": "kubawerlos/php-cs-fixer-custom-fixers",
             "version": "v3.37.4",

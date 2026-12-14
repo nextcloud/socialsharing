@@ -39,7 +39,7 @@ for dir in socialsharing_*/; do
 	done
 	grep -qE "^$app/l10n/[^/]+\.json$" <<< "$listing" || { echo "::error::$archive contains no translations"; FAILED=1; }
 
-	for excluded in .git build composer.json composer.lock Makefile node_modules screenshots tests .tx; do
+	for excluded in .git build composer.json composer.lock Makefile node_modules screenshots tests .tx vendor/bin vendor/bamarni vendor-bin; do
 		if grep -qxF -e "$app/$excluded" -e "$app/$excluded/" <<< "$listing"; then
 			echo "::error::$archive contains $app/$excluded, which the Makefile excludes"
 			FAILED=1
