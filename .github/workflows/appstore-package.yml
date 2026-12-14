@@ -38,6 +38,26 @@ jobs:
       - name: Set up npm ${{ steps.versions.outputs.package-manager-version }}
         run: npm i -g 'npm@${{ steps.versions.outputs.package-manager-version }}'
 
+      - name: Get php version
+        id: php-versions
+        uses: nextcloud-libraries/nextcloud-version-matrix@d96fc6d3fd6cb9fc67f92d72aed808e802a5e65b # v1.3.6
+        with:
+          filename: socialsharing_bluesky/appinfo/info.xml
+
+      - name: Set up php ${{ steps.php-versions.outputs.php-min }}
+        uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
+        with:
+          php-version: ${{ steps.php-versions.outputs.php-min }}
+          coverage: none
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Install composer dependencies without dev packages, as the release does
+        run: |
+          for APP in socialsharing_*/; do
+            (cd "$APP" && composer install --no-dev --no-interaction)
+          done
+
       - name: Build all apps
         env:
           CYPRESS_INSTALL_BINARY: 0
