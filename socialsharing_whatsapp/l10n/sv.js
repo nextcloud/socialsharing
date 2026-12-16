@@ -3,6 +3,7 @@ OC.L10N.register(
     {
     "Social sharing via WhatsApp" : "Delning via WhatsApp",
     "Enable direct sharing of files via WhatsApp, using shared links." : "Aktivera direktdelning av filer via WhatsApp med delningslänkar.",
-    "I shared a file with you" : "Jag delade en fil med dig"
+    "I shared a file with you" : "Jag delade en fil med dig",
+    "Share to WhatsApp" : "Dela till WhatsApp"
 },
 "nplurals=2; plural=(n != 1);");
