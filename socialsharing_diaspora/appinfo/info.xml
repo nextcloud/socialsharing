@@ -8,7 +8,7 @@
 	<name>Social sharing via Diaspora</name>
 	<summary>Enable direct sharing of files via Diaspora, using shared links.</summary>
 	<description>Enable direct sharing of files via Diaspora, using shared links.</description>
-	<version>5.0.4</version>
+	<version>5.1.0</version>
 	<licence>AGPL-3.0-or-later</licence>
 	<author>Roeland Jago Douma</author>
 	<namespace>SocialSharingDiaspora</namespace>
@@ -17,6 +17,6 @@
 	<bugs>https://github.com/nextcloud/socialsharing</bugs>
 	<screenshot>https://raw.githubusercontent.com/nextcloud/socialsharing/master/socialsharing_diaspora/screenshots/preview.png</screenshot>
 	<dependencies>
-		<nextcloud min-version="35" max-version="35" />
+		<nextcloud min-version="35" max-version="36" />
 	</dependencies>
 	</info>
