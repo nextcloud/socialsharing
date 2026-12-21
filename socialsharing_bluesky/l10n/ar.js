@@ -3,6 +3,7 @@ OC.L10N.register(
     {
     "Social sharing via Bluesky" : "مشاركة اجتماعية عبر \"بلوسكاي\"",
     "Enable direct sharing of files via Bluesky, using shared links." : "تمكين المشاركة المباشرة للملفات عبر \"بلوسكاي\" باستعمال روابط المشاركة.",
+    "Enable direct sharing of files via Bluesky, using shared links.\n\nThis app always links to bsky.app. Using other domains is not possible with this app." : "تفعيل المشاركة المباشرة للملفات عبر Bluesky باستخدام روابط المشاركة.\n\nيرتبط هذا التطبيق دائمًا بـ bsky.app. لا يمكن استخدام نطاقات أخرى مع هذا التطبيق.",
     "I shared a file with you" : "لقد شاركتُ ملفاً معك",
     "Share to Bluesky" : "مشاركة عبر \"بلوسكاي\""
 },
